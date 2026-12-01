@@ -13,3 +13,4 @@ Desenvolver soluções de software personalizadas, acessíveis e de alta qualida
 - **Jairo Ribeiro** — CEO e Programador backend
 - **Jádylla Lima** — Programadora frontend e Marketing
 - **Luiza Sousa** — Especialista em Bancos de Dados
+- **"Maria Oliveira** — Programadora backend
